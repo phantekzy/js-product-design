@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product page JS</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <div class="product">
+
+      <!-- Product Gallery -->
+      <div class="gallery">
+        <!-- Main product image -->
+        <img src="img/image1.png" id="imgPro" alt="Product Image">
+
+        <!-- Image controls (small dots to switch images) -->
+        <div class="controls">
+          <span class="btn active" data-img="img/image1.png"></span>
+          <span class="btn" data-img="img/image2.png"></span>
+          <span class="btn" data-img="img/image3.png"></span>
+        </div>
+      </div>
+
+      <!-- Product details -->
+      <div class="details">
+        <h1>T-shirt Shab rejla</h1>
+        <h2>4500DA</h2>
+        <h3>30% OFF</h3>
+        <p>
+          T-shirt Lacoste in the style of Algerian shab el rejla (Mafia of streets).
+          Wear it and you will feel like you are the most masculine and manly man
+          on Earth.
+        </p>
+
+        <!-- Product options form -->
+        <form>
+          <!-- Size selection -->
+          <div class="size-select">
+            <p>SIZE</p>
+            <label><input type="radio" name="size" value="S"><span>S</span></label>
+            <label><input type="radio" name="size" value="M"><span>M</span></label>
+            <label><input type="radio" name="size" value="L"><span>L</span></label>
+            <label><input type="radio" name="size" value="XL"><span>XL</span></label>
+            <label><input type="radio" name="size" value="XXL"><span>XXL</span></label>
+          </div>
+
+          <!-- Color selection -->
+          <div class="color-select">
+            <p>COLOR</p>
+            <label><input type="radio" name="color" id="red"><span class="color-1"></span></label>
+            <label><input type="radio" name="color" id="green"><span class="color-2"></span></label>
+            <label><input type="radio" name="color" id="blue"><span class="color-3"></span></label>
+            <label><input type="radio" name="color" id="black"><span class="color-4"></span></label>
+          </div>
+
+          <!-- Quantity selection -->
+          <div class="quantity-select">
+            <p>Quantity</p>
+            <input type="number" value="1" min="1">
+          </div>
+
+          <!-- Buy button -->
+          <button type="submit">Buy Now</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
